@@ -511,24 +511,7 @@ For source questions, collaboration, or educational support arrangements, email 
 - Exact provenance for WPS / PixieDust components adapted from third-party GPL projects is documented in [`src/pixiedust/UPSTREAM.md`](src/pixiedust/UPSTREAM.md). Because the combined firmware incorporates GPL-3.0 code, binary distributions are accompanied by Corresponding Source under the GPL terms (the matching `v11.6.0-lab` source tree and GitHub Release source archives are provided at no charge: [Source archive at tag v11.6.0-lab](https://github.com/YOUR_GITHUB_USERNAME/BlueFi-Compass/archive/refs/tags/v11.6.0-lab.zip)).
 - All modifications and original integration code in this release are provided under the same GPL-3.0 terms. Upstream copyright notices remain the property of their respective authors.
 
-## Acknowledgments and references
-
-### Integrated or directly adapted upstream work
-
-- **[7wp81x/NRSuite-firmware](https://github.com/7wp81x/NRSuite-firmware)** (GPL-3.0) — WPS registrar transport and M1–M8 crypto adapted in `src/pixiedust/` for ESP32-C5 on-board operation. Related Android project reference: **[7wp81x/NRSuite-Android](https://github.com/7wp81x/NRSuite-Android)**. See `src/pixiedust/UPSTREAM.md` for exact files and local changes.
-- **[wiire-a/pixiewps](https://github.com/wiire-a/pixiewps)** (GPL-3.0-or-later) — Ralink LFSR reconstruction, eCos simplest/simple PRNGs, glibc/RTL PRNG and time-seed window logic adapted in `src/pixiedust/pixie_cracker.cpp`.
-- **[bmorcelli/Bruce](https://github.com/bmorcelli/Bruce)** (GPL-3.0+) — PRNG ordering/strategy in BruceWifite `lib/BruceWifite/src/pixie.c` cross-checked during integration. Related project reference: **[brudevices/firmware](https://github.com/brudevices/firmware)**.
-- **[x1watt/esp32-c5-deauth](https://github.com/x1watt/esp32-c5-deauth)** — public research identifying the ESP32-C5 `ieee80211_raw_frame_sanity_check()` management-frame restriction and library-level patching approach.
-- **[Evil-Project-Team/ESP32-C5-J4CK3D](https://github.com/Evil-Project-Team/ESP32-C5-J4CK3D)** — independent raw-frame sanity-check bypass reference; BlueFi uses an archive-level 8-byte patch to avoid duplicate strong-symbol link conflicts.
-
-### Architecture and protocol research references
-
-Code architecture, frame pacing, advertisement layouts, and protocol constants were compared against these public educational repositories (no binary `.a` from an incompatible IDF build is shipped or linked from them):
-
-- **[justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder)** — `esp_wifi_80211_tx` pacing and `NO_MEM` handling, bidirectional management-frame concepts, wildcard DNS / captive-probe handling patterns.
-- **[GhostESP-Revival/GhostESP](https://github.com/GhostESP-Revival/GhostESP)** — BLE advertising semantics and vendor advertisement layouts (also compared with the `Development-deki` branch referenced in earlier engineering notes).
-- **[Alexxdal/ESP32WifiPhisher](https://github.com/Alexxdal/ESP32WifiPhisher)** — educational ESP32 phishing/portal architecture reference.
-- **[C5Lab/pancake](https://github.com/C5Lab/pancake)** — ESP32-C5 platform and security-lab tooling reference.
+.
 
 ### Libraries and platform ecosystem
 
