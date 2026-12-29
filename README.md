@@ -494,7 +494,7 @@ If BlueFi Compass helps your coursework, club lab, or cybersecurity learning and
 
 | Contact | Details |
 | --- | --- |
-| Maintainer | **Jayed Sadiq** — BAU CSE, Cybersecurity & Ethical Testing |
+| Maintainer | **Jayed Sadiq** — Cybersecurity & Ethical Testing |
 | Portfolio | **[jayedsadiq.me](https://jayedsadiq.me)** |
 | Email | **[jayedsadiq5@gmail.com](mailto:jayedsadiq5@gmail.com)** |
 | Phone (Bangladesh) | **01410070474** |
