@@ -4,7 +4,7 @@
 
   <h1>BlueFi Compass</h1>
   <p><strong>All-in-one Wi-Fi and Bluetooth LE security research workstation on one ESP32-C5 N16R8 board.</strong></p>
-  <p>Built for the BAU CSE <em>Cybersecurity &amp; Ethical Testing</em> course by <strong>Jayed Sadiq</strong>.</p>
+  <p>Built for the <em>Cybersecurity &amp; Ethical Testing</em> course by <strong>Jayed Sadiq</strong>.</p>
 
   <p>
     <a href="https://github.com/YOUR_GITHUB_USERNAME/BlueFi-Compass/releases"><img src="https://img.shields.io/github/v/release/YOUR_GITHUB_USERNAME/BlueFi-Compass?label=release&color=c9f75f" alt="Latest release" /></a>
